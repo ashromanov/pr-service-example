@@ -1,0 +1,20 @@
+[project]
+name = "pr-service-example"
+version = "0.0.1"
+description = "Example of PR service."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "dishka>=1.7.2",
+    "fastapi[standard]>=0.121.1",
+    "pydantic-settings>=2.12.0",
+    "sqlalchemy[asyncio]>=2.0.44",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.1",
+    "pytest-asyncio>=0.25.2",
+    "httpx>=0.28.1",
+]
